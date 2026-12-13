@@ -1,0 +1,132 @@
+{
+  "etiquetas": {
+    "accion": "Combate frecuente y ritmo rápido",
+    "tension": "Persecuciones, peligro constante, sustos",
+    "psicologico": "Terror mental, ambigüedad, lo que no se ve",
+    "atmosfera": "Ambientación, sonido y entorno como protagonistas",
+    "supervivencia": "Recursos escasos, gestión de inventario",
+    "puzles": "Acertijos y resolución de problemas",
+    "exploracion": "Descubrir escenarios, secretos y rutas alternativas",
+    "historia": "Narrativa y personajes como eje central",
+    "dificultad": "Retos exigentes que premian la habilidad",
+    "sigilo": "Esconderse, evitar enemigos"
+  },
+
+  "gustos": {
+    "terror": {
+      "puntosIniciales": {
+        "resident-evil": { "accion": 2, "supervivencia": 2, "tension": 1 },
+        "silent-hill": { "psicologico": 2, "atmosfera": 2, "historia": 1 }
+      },
+      "preguntas": [
+        {
+          "id": "terror-1",
+          "texto": "¿Qué es lo que más te asusta en un juego?",
+          "opciones": [
+            { "id": "a", "texto": "Que algo me persiga sin descanso", "puntos": { "tension": 2, "accion": 1 } },
+            { "id": "b", "texto": "Lo que no puedo ver ni entender", "puntos": { "psicologico": 2, "atmosfera": 1 } },
+            { "id": "c", "texto": "Quedarme sin munición ni curas", "puntos": { "supervivencia": 2, "tension": 1 } },
+            { "id": "d", "texto": "No poder defenderme", "puntos": { "sigilo": 2, "tension": 1 } }
+          ]
+        },
+        {
+          "id": "terror-2",
+          "texto": "Ante un enemigo, ¿qué prefieres hacer?",
+          "opciones": [
+            { "id": "a", "texto": "Enfrentarlo con todo lo que tengo", "puntos": { "accion": 2, "dificultad": 1 } },
+            { "id": "b", "texto": "Esconderme y esperar a que pase", "puntos": { "sigilo": 2, "tension": 1 } },
+            { "id": "c", "texto": "Huir y buscar otro camino", "puntos": { "exploracion": 1, "tension": 1 } },
+            { "id": "d", "texto": "Evitarlo si puedo, cada bala cuenta", "puntos": { "supervivencia": 2 } }
+          ]
+        },
+        {
+          "id": "terror-3",
+          "texto": "¿Qué escenario te atrae más?",
+          "opciones": [
+            { "id": "a", "texto": "Una mansión llena de secretos", "puntos": { "puzles": 2, "exploracion": 1 } },
+            { "id": "b", "texto": "Un pueblo cubierto de niebla", "puntos": { "atmosfera": 2, "psicologico": 1 } },
+            { "id": "c", "texto": "Una nave o estación abandonada", "puntos": { "atmosfera": 1, "tension": 1, "supervivencia": 1 } },
+            { "id": "d", "texto": "Un lugar que cambia y no tiene lógica", "puntos": { "psicologico": 2, "historia": 1 } }
+          ]
+        },
+        {
+          "id": "terror-4",
+          "texto": "¿Qué papel debería tener la historia?",
+          "opciones": [
+            { "id": "a", "texto": "Es lo más importante, quiero entenderla", "puntos": { "historia": 2 } },
+            { "id": "b", "texto": "Me gusta que sea misteriosa y abierta", "puntos": { "psicologico": 1, "historia": 1 } },
+            { "id": "c", "texto": "Basta con un buen pretexto para jugar", "puntos": { "accion": 2 } }
+          ]
+        },
+        {
+          "id": "terror-5",
+          "texto": "¿Cuánto reto buscas?",
+          "opciones": [
+            { "id": "a", "texto": "Mucho, quiero sufrir y mejorar", "puntos": { "dificultad": 2, "supervivencia": 1 } },
+            { "id": "b", "texto": "Un equilibrio justo", "puntos": { "dificultad": 1 } },
+            { "id": "c", "texto": "Poco, prefiero disfrutar la experiencia", "puntos": { "atmosfera": 1, "historia": 1 } }
+          ]
+        }
+      ]
+    }
+  },
+
+  "personalidad": {
+    "puntosIniciales": {
+      "retos": { "dificultad": 3 },
+      "curioso": { "exploracion": 2, "puzles": 1 },
+      "adrenalina": { "accion": 2, "tension": 1 },
+      "historias": { "historia": 3 }
+    },
+    "preguntas": [
+      {
+        "id": "personalidad-1",
+        "texto": "Tienes una tarde libre, ¿qué haces?",
+        "opciones": [
+          { "id": "a", "texto": "Busco un reto que me cueste superar", "puntos": { "dificultad": 2 } },
+          { "id": "b", "texto": "Salgo a recorrer un sitio que no conozco", "puntos": { "exploracion": 2 } },
+          { "id": "c", "texto": "Algo con emoción y movimiento", "puntos": { "accion": 2 } },
+          { "id": "d", "texto": "Una buena película o libro", "puntos": { "historia": 2 } }
+        ]
+      },
+      {
+        "id": "personalidad-2",
+        "texto": "Cuando algo te sale mal, tú...",
+        "opciones": [
+          { "id": "a", "texto": "Lo intento una y otra vez hasta lograrlo", "puntos": { "dificultad": 2 } },
+          { "id": "b", "texto": "Busco otra forma de resolverlo", "puntos": { "puzles": 2 } },
+          { "id": "c", "texto": "Lo dejo y paso a otra cosa", "puntos": { "exploracion": 1, "historia": 1 } }
+        ]
+      },
+      {
+        "id": "personalidad-3",
+        "texto": "¿Qué te llevas de una buena experiencia?",
+        "opciones": [
+          { "id": "a", "texto": "La satisfacción de haberlo conseguido", "puntos": { "dificultad": 2 } },
+          { "id": "b", "texto": "Los lugares que descubrí", "puntos": { "exploracion": 2, "atmosfera": 1 } },
+          { "id": "c", "texto": "La adrenalina del momento", "puntos": { "accion": 1, "tension": 2 } },
+          { "id": "d", "texto": "Los personajes y lo que vivieron", "puntos": { "historia": 2 } }
+        ]
+      },
+      {
+        "id": "personalidad-4",
+        "texto": "¿Cómo te gusta resolver los problemas?",
+        "opciones": [
+          { "id": "a", "texto": "Pensando con calma cada paso", "puntos": { "puzles": 2, "sigilo": 1 } },
+          { "id": "b", "texto": "Actuando rápido y sobre la marcha", "puntos": { "accion": 2 } },
+          { "id": "c", "texto": "Observando todo antes de decidir", "puntos": { "exploracion": 1, "sigilo": 1 } }
+        ]
+      },
+      {
+        "id": "personalidad-5",
+        "texto": "¿Qué ambiente te atrae más?",
+        "opciones": [
+          { "id": "a", "texto": "Oscuro e inquietante", "puntos": { "atmosfera": 2, "psicologico": 1 } },
+          { "id": "b", "texto": "Épico y lleno de peligros", "puntos": { "accion": 1, "dificultad": 1 } },
+          { "id": "c", "texto": "Amplio y lleno de secretos", "puntos": { "exploracion": 2 } },
+          { "id": "d", "texto": "Emotivo y cercano", "puntos": { "historia": 2 } }
+        ]
+      }
+    ]
+  }
+}
