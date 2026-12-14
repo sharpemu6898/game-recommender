@@ -68,6 +68,64 @@
           ]
         }
       ]
+    },
+
+    "accion": {
+      "puntosIniciales": {
+        "devil-may-cry": { "accion": 3, "dificultad": 2 },
+        "god-of-war": { "historia": 2, "accion": 2, "exploracion": 1 }
+      },
+      "preguntas": [
+        {
+          "id": "accion-1",
+          "texto": "¿Qué es lo que más disfrutas de un combate?",
+          "opciones": [
+            { "id": "a", "texto": "Encadenar combos con estilo", "puntos": { "accion": 2, "dificultad": 1 } },
+            { "id": "b", "texto": "Que cada golpe tenga peso y estrategia", "puntos": { "dificultad": 2, "accion": 1 } },
+            { "id": "c", "texto": "Acabar con el enemigo sin que me vea", "puntos": { "sigilo": 2 } },
+            { "id": "d", "texto": "Combinar armas y habilidades distintas", "puntos": { "accion": 1, "puzles": 1 } }
+          ]
+        },
+        {
+          "id": "accion-2",
+          "texto": "¿Cómo te gusta que sea un jefe final?",
+          "opciones": [
+            { "id": "a", "texto": "Muy difícil, de los que hay que aprenderse", "puntos": { "dificultad": 2, "accion": 1 } },
+            { "id": "b", "texto": "Espectacular, como una escena de película", "puntos": { "historia": 1, "accion": 1, "atmosfera": 1 } },
+            { "id": "c", "texto": "Que pueda vencerlo con ingenio", "puntos": { "puzles": 2 } }
+          ]
+        },
+        {
+          "id": "accion-3",
+          "texto": "Entre combate y combate, ¿qué prefieres?",
+          "opciones": [
+            { "id": "a", "texto": "Ir directo a la siguiente pelea", "puntos": { "accion": 2 } },
+            { "id": "b", "texto": "Explorar el mapa y buscar secretos", "puntos": { "exploracion": 2 } },
+            { "id": "c", "texto": "Avanzar en la historia", "puntos": { "historia": 2 } },
+            { "id": "d", "texto": "Resolver algún acertijo", "puntos": { "puzles": 2 } }
+          ]
+        },
+        {
+          "id": "accion-4",
+          "texto": "¿Qué tipo de mundo te atrae más?",
+          "opciones": [
+            { "id": "a", "texto": "Niveles intensos y directos", "puntos": { "accion": 2 } },
+            { "id": "b", "texto": "Un mundo abierto enorme", "puntos": { "exploracion": 2, "atmosfera": 1 } },
+            { "id": "c", "texto": "Un mundo oscuro y hostil", "puntos": { "atmosfera": 2, "dificultad": 1 } },
+            { "id": "d", "texto": "Uno lleno de mitología y leyendas", "puntos": { "historia": 1, "atmosfera": 1, "exploracion": 1 } }
+          ]
+        },
+        {
+          "id": "accion-5",
+          "texto": "Te rodea un grupo de enemigos, ¿qué haces?",
+          "opciones": [
+            { "id": "a", "texto": "Me lanzo de frente", "puntos": { "accion": 2 } },
+            { "id": "b", "texto": "Los elimino uno a uno en silencio", "puntos": { "sigilo": 2 } },
+            { "id": "c", "texto": "Aprovecho el entorno a mi favor", "puntos": { "puzles": 1, "exploracion": 1 } },
+            { "id": "d", "texto": "Me retiro, me preparo y vuelvo", "puntos": { "supervivencia": 1, "dificultad": 1 } }
+          ]
+        }
+      ]
     }
   },
 

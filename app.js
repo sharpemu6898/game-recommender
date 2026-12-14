@@ -54,7 +54,11 @@ function mostrarPantalla(pantalla, contenedor) {
           Basado en tus preferencias
         </h2>
 
-        <button type="button" class="boton-test">
+        <button
+          type="button"
+          class="boton-test"
+          data-pantalla="accion"
+        >
           Acción
         </button>
 
@@ -118,6 +122,48 @@ function mostrarPantalla(pantalla, contenedor) {
       `;
       break;
 
+    case "accion":
+      contenedor.innerHTML = `
+        <h2 class="subtitulo-opciones">
+          Escoge tu referente de acción
+        </h2>
+
+        <div class="lista-referentes">
+          <button
+            type="button"
+            class="tarjeta-referente"
+            data-referente="devil-may-cry"
+          >
+            <img
+              class="imagen-referente"
+              src="estilo/assets/devil-may-cry.jpg"
+              alt="Portada de Devil May Cry"
+            />
+
+            <span class="nombre-referente">
+              Devil May Cry
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="tarjeta-referente"
+            data-referente="god-of-war"
+          >
+            <img
+              class="imagen-referente"
+              src="estilo/assets/god-of-war.jpg"
+              alt="Portada de God of War"
+            />
+
+            <span class="nombre-referente">
+              God of War
+            </span>
+          </button>
+        </div>
+      `;
+      break;
+
     case "personalidad":
       contenedor.innerHTML = `
         <h2 class="subtitulo-opciones">
@@ -164,6 +210,7 @@ function manejarSeleccionIndex(evento, contenedor) {
         break;
 
       case "terror":
+      case "accion":
         estadoTest.genero = pantalla;
         break;
 
@@ -189,8 +236,7 @@ function manejarSeleccionIndex(evento, contenedor) {
 function guardarSeleccionInicial() {
   sessionStorage.setItem("estadoTest", JSON.stringify(estadoTest));
 
-  // Activar cuando exista cuestionario.html:
-  // window.location.href = "cuestionario.html";
+  window.location.href = "cuestionario.html";
 }
 
 inicializarIndex();

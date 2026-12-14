@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="index,follow" />
+    <title>Cuestionario | Game Recommender</title>
+    <link rel="stylesheet" href="estilo/estilo.css" />
+    <script src="cuestionario.js" defer></script>
+  </head>
+
+  <body>
+    <main class="cuestionario">
+      <a href="index.html">Volver al inicio</a>
+      <h1>Encuentra tu próxima aventura</h1>
+
+      <p id="estado-cuestionario" role="status">
+        El cuestionario estará disponible próximamente.
+      </p>
+
+      <section id="cuestionario" aria-labelledby="pregunta" hidden>
+        <p id="progreso"></p>
+        <h2 id="pregunta" tabindex="-1"></h2>
+        <div id="opciones-respuesta"></div>
+        <button type="button" id="boton-atras" hidden>← Atrás</button>
+      </section>
+
+      <section id="resultado" aria-labelledby="titulo-resultado" hidden>
+        <h2 id="titulo-resultado" tabindex="-1">Tu recomendación</h2>
+        <div id="detalle-resultado"></div>
+      </section>
+    </main>
+  </body>
+</html>

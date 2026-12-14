@@ -274,3 +274,213 @@ main {
     animation: none;
   }
 }
+
+/* ===== Cuestionario ===== */
+main.cuestionario {
+  gap: 18px;
+  padding: 16px 16px 40px;
+  box-sizing: border-box;
+}
+
+/* display: grid anula el atributo hidden; esto lo respeta */
+.cuestionario [hidden] {
+  display: none !important;
+}
+
+/* Casita: el texto "Volver al inicio" se oculta a la vista pero lo leen los lectores de pantalla */
+.cuestionario > a {
+  justify-self: start;
+  width: 44px;
+  height: 44px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-indent: 100%;
+  border-radius: 12px;
+  background: rgb(0 0 0 / 55%)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 10.5 12 3l9 7.5'/%3E%3Cpath d='M5 9.5V21h5v-6h4v6h5V9.5'/%3E%3C/svg%3E")
+    center / 26px no-repeat;
+  animation: pop 0.5s both;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.cuestionario > a:hover,
+.cuestionario > a:focus-visible {
+  transform: scale(1.1);
+  box-shadow: 0 0 16px rgb(125 249 255 / 65%);
+}
+
+.cuestionario > a:focus-visible {
+  outline: 2px solid #7df9ff;
+  outline-offset: 3px;
+}
+
+.cuestionario > a:active {
+  transform: scale(0.95);
+}
+
+/* Título: recuadro negro con texto blanco */
+.cuestionario h1 {
+  width: min(90%, 520px);
+  margin: 0;
+  padding: 16px 24px;
+  box-sizing: border-box;
+  border-radius: 14px;
+  background-color: black;
+  color: white;
+  font-size: clamp(1.4rem, 6vw, 2rem);
+  text-align: center;
+  animation: pop 0.5s both;
+}
+
+#estado-cuestionario {
+  margin: 0;
+  color: var(--color-texto);
+  text-align: center;
+}
+
+#cuestionario {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  width: 100%;
+}
+
+#progreso {
+  margin: 0;
+  color: var(--color-texto);
+  font-size: 0.95rem;
+  letter-spacing: 0.05em;
+  opacity: 0.85;
+}
+
+/* Pregunta: letras negras con contorno blanco */
+#pregunta {
+  width: min(90%, 560px);
+  margin: 0;
+  color: black;
+  -webkit-text-stroke: 6px white;
+  paint-order: stroke fill;
+  font-size: clamp(1.3rem, 5vw, 1.8rem);
+  line-height: 1.25;
+  text-align: center;
+  animation: aparecer 0.5s both;
+}
+
+#pregunta:focus {
+  outline: none;
+}
+
+#opciones-respuesta {
+  display: grid;
+  gap: 12px;
+  width: min(90%, 480px);
+}
+
+/* Opciones: morado oscuro con borde cian */
+.boton-test.boton-respuesta {
+  width: 100%;
+  padding: 14px 20px;
+  border: 2px solid #7df9ff;
+  border-radius: 12px;
+  background: #24102f;
+  color: white;
+  font-size: 1.1rem;
+  line-height: 1.3;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.boton-respuesta:nth-child(2) {
+  animation-delay: 0.05s;
+}
+
+.boton-respuesta:nth-child(3) {
+  animation-delay: 0.1s;
+}
+
+.boton-respuesta:nth-child(4) {
+  animation-delay: 0.15s;
+}
+
+.boton-test.boton-respuesta:hover,
+.boton-test.boton-respuesta:focus-visible {
+  transform: scale(1.04);
+  background: #3a1a52;
+  box-shadow: 0 0 16px rgb(125 249 255 / 55%);
+}
+
+.boton-test.boton-respuesta:focus-visible {
+  outline: 2px solid #7df9ff;
+  outline-offset: 3px;
+}
+
+.boton-test.boton-respuesta:active {
+  transform: scale(0.95);
+  background: #1a0a24;
+}
+
+/* Opción ya elegida (al volver atrás) */
+.boton-test.boton-respuesta.seleccionada {
+  background: #4b1f6e;
+  box-shadow: 0 0 16px rgb(125 249 255 / 55%);
+}
+
+/* Botón Atrás: mismo estilo, más discreto */
+#boton-atras {
+  padding: 8px 18px;
+  border: 1px solid rgb(125 249 255 / 60%);
+  border-radius: 999px;
+  background: rgb(36 16 47 / 70%);
+  color: white;
+  font-family: var(--fuente-principal);
+  font-size: 0.95rem;
+  cursor: pointer;
+  animation: pop 0.5s both;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+#boton-atras:hover,
+#boton-atras:focus-visible {
+  transform: scale(1.05);
+  border-color: #7df9ff;
+  box-shadow: 0 0 12px rgb(125 249 255 / 50%);
+}
+
+#boton-atras:focus-visible {
+  outline: 2px solid #7df9ff;
+  outline-offset: 3px;
+}
+
+#boton-atras:active {
+  transform: scale(0.95);
+}
+
+/* Imagen del juego recomendado: 320px de alto, sin deformarse */
+.imagen-juego {
+  display: block;
+  height: 320px;
+  width: auto;
+  max-width: 100%;
+  margin-inline: auto;
+  object-fit: contain;
+  border-radius: 14px;
+  box-shadow: 0 0 20px rgb(0 0 0 / 45%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cuestionario > a,
+  .cuestionario h1,
+  #pregunta,
+  .boton-respuesta,
+  #boton-atras {
+    animation: none;
+    transition: none;
+  }
+}
