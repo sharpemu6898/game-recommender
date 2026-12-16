@@ -14,6 +14,7 @@
 
   "gustos": {
     "terror": {
+      "pesoPuntosIniciales": 0.5,
       "puntosIniciales": {
         "resident-evil": { "accion": 2, "supervivencia": 2, "tension": 1 },
         "silent-hill": { "psicologico": 2, "atmosfera": 2, "historia": 1 }
@@ -71,6 +72,7 @@
     },
 
     "accion": {
+      "pesoPuntosIniciales": 0.5,
       "puntosIniciales": {
         "devil-may-cry": { "accion": 3, "dificultad": 2 },
         "god-of-war": { "historia": 2, "accion": 2, "exploracion": 1 }

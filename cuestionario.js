@@ -102,9 +102,17 @@ function obtenerSeccion(datos, estadoTest) {
       const genero = datos.gustos[estadoTest.genero];
       if (!genero) return null;
 
+      const pesoInicial = genero.pesoPuntosIniciales ?? 1;
+      const puntosReferente = genero.puntosIniciales[estadoTest.referente] ?? {};
+
       return {
         preguntas: genero.preguntas,
-        puntosIniciales: genero.puntosIniciales[estadoTest.referente] ?? {},
+        puntosIniciales: Object.fromEntries(
+          Object.entries(puntosReferente).map(([etiqueta, puntos]) => [
+            etiqueta,
+            puntos * pesoInicial,
+          ]),
+        ),
       };
     }
 
@@ -205,15 +213,20 @@ function filtrarJuegos(juegos, estadoTest) {
   );
 }
 
-// Coincidencia entre el perfil del usuario y las etiquetas del juego
+// Similitud coseno entre el perfil del usuario y las etiquetas del juego
 function puntuarJuego(perfil, juego) {
-  let total = 0;
+  const coincidencia = Object.entries(perfil).reduce(
+    (total, [etiqueta, puntos]) =>
+      total + puntos * (juego.etiquetas[etiqueta] ?? 0),
+    0,
+  );
 
-  for (const [etiqueta, valor] of Object.entries(perfil)) {
-    total += valor * (juego.etiquetas[etiqueta] ?? 0);
-  }
+  const magnitudUsuario = Math.hypot(...Object.values(perfil));
+  const magnitudJuego = Math.hypot(...Object.values(juego.etiquetas));
 
-  return total;
+  if (magnitudUsuario === 0 || magnitudJuego === 0) return 0;
+
+  return coincidencia / (magnitudUsuario * magnitudJuego);
 }
 
 // Toma los mejores sin repetir saga (no sabemos cuántos revisaremos → while)
