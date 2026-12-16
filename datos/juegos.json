@@ -13,7 +13,7 @@
     "titulo": "Dead Space",
     "saga": "dead-space",
     "generos": ["terror"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693980/header.jpg",
     "descripcion": "Sobrevive a bordo de una nave minera infestada desmembrando criaturas en la oscuridad del espacio.",
     "etiquetas": { "accion": 3, "tension": 3, "atmosfera": 3, "supervivencia": 2, "exploracion": 1, "historia": 1 }
   },
@@ -22,7 +22,7 @@
     "titulo": "Alien: Isolation",
     "saga": "alien",
     "generos": ["terror"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214490/header.jpg",
     "descripcion": "Una estación espacial y una criatura imposible de matar: esconderte es tu única opción.",
     "etiquetas": { "sigilo": 3, "tension": 3, "atmosfera": 3, "supervivencia": 2, "dificultad": 2 }
   },
@@ -31,7 +31,7 @@
     "titulo": "Outlast",
     "saga": "outlast",
     "generos": ["terror"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/header.jpg",
     "descripcion": "Un periodista sin armas, una cámara y un manicomio del que tiene que escapar.",
     "etiquetas": { "sigilo": 3, "tension": 3, "atmosfera": 2, "psicologico": 1 }
   },
@@ -40,7 +40,7 @@
     "titulo": "Amnesia: The Bunker",
     "saga": "amnesia",
     "generos": ["terror"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944430/header.jpg",
     "descripcion": "Un búnker de la Primera Guerra Mundial, recursos mínimos y algo que te caza en la oscuridad.",
     "etiquetas": { "supervivencia": 3, "tension": 3, "sigilo": 2, "puzles": 2, "atmosfera": 2 }
   },
@@ -49,7 +49,7 @@
     "titulo": "SOMA",
     "saga": "soma",
     "generos": ["terror"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/header.jpg",
     "descripcion": "Terror bajo el océano que te hará preguntarte qué significa ser humano.",
     "etiquetas": { "psicologico": 3, "historia": 3, "atmosfera": 3, "puzles": 1, "sigilo": 1, "exploracion": 1 }
   },
@@ -58,7 +58,7 @@
     "titulo": "Layers of Fear",
     "saga": "layers-of-fear",
     "generos": ["terror"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1946700/ef7fe3781df901152466637907c583426c5ff473/header.jpg",
     "descripcion": "Una casa que cambia a tus espaldas y la mente rota de un artista obsesionado.",
     "etiquetas": { "psicologico": 3, "atmosfera": 3, "historia": 2, "puzles": 1, "exploracion": 1 }
   },
@@ -67,7 +67,7 @@
     "titulo": "Signalis",
     "saga": "signalis",
     "generos": ["terror"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262350/header.jpg",
     "descripcion": "Survival horror clásico con inventario limitado, puzles y una historia tan bella como inquietante.",
     "etiquetas": { "supervivencia": 3, "psicologico": 3, "atmosfera": 3, "puzles": 2, "historia": 2 }
   },
@@ -94,7 +94,7 @@
     "titulo": "The Sinking City 2",
     "saga": "the-sinking-city",
     "generos": ["terror"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2825860/05f1db0ecea4914621f13ebaa81710e505de2c6b/header.jpg",
     "descripcion": "Survival horror lovecraftiano en una Arkham inundada, donde la cordura es tan escasa como las balas.",
     "etiquetas": { "atmosfera": 3, "psicologico": 2, "supervivencia": 2, "tension": 2, "accion": 1, "exploracion": 1, "puzles": 1 }
   },
@@ -140,7 +140,7 @@
     "titulo": "God of War",
     "saga": "god-of-war",
     "generos": ["accion"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg",
     "descripcion": "Kratos y su hijo emprenden un viaje por la mitología nórdica entre combates brutales.",
     "etiquetas": { "accion": 3, "historia": 3, "exploracion": 2, "puzles": 1, "dificultad": 1 }
   },
@@ -149,7 +149,7 @@
     "titulo": "DOOM Eternal",
     "saga": "doom",
     "generos": ["accion"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/feaf8293bcd2d078422faa547bc0d707c08f606e/header.jpg",
     "descripcion": "Disparos sin pausa contra hordas demoníacas a un ritmo endiablado.",
     "etiquetas": { "accion": 3, "dificultad": 2, "tension": 1 }
   },
@@ -158,7 +158,7 @@
     "titulo": "Ghost of Tsushima",
     "saga": "ghost-of-tsushima",
     "generos": ["accion"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg",
     "descripcion": "Un samurái defiende su isla de la invasión mongola entre duelos, sigilo y paisajes de ensueño.",
     "etiquetas": { "accion": 2, "sigilo": 2, "exploracion": 2, "atmosfera": 2, "historia": 2 }
   },
@@ -167,7 +167,7 @@
     "titulo": "Hades",
     "saga": "hades",
     "generos": ["accion"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/header.jpg",
     "descripcion": "Escapa del inframundo una y otra vez en combates rápidos que nunca se repiten igual.",
     "etiquetas": { "accion": 3, "dificultad": 2, "historia": 2 }
   },
@@ -176,7 +176,7 @@
     "titulo": "Elden Ring",
     "saga": "elden-ring",
     "generos": ["accion"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg",
     "descripcion": "Un mundo abierto lleno de secretos y jefes que pondrán a prueba tu paciencia y habilidad.",
     "etiquetas": { "dificultad": 3, "exploracion": 3, "accion": 2, "atmosfera": 2 }
   },
@@ -185,7 +185,7 @@
     "titulo": "Metal Gear Solid V: The Phantom Pain",
     "saga": "metal-gear",
     "generos": ["accion"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287700/header.jpg",
     "descripcion": "Infiltración táctica con libertad total para planear cada misión a tu manera.",
     "etiquetas": { "sigilo": 3, "accion": 2, "exploracion": 2, "puzles": 1, "historia": 1 }
   },
@@ -194,7 +194,7 @@
     "titulo": "Metal Gear Rising: Revengeance",
     "saga": "metal-gear",
     "generos": ["accion"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/235460/header.jpg",
     "descripcion": "Un ciborg con espada que lo corta todo, combates frenéticos y jefes inolvidables.",
     "etiquetas": { "accion": 3, "dificultad": 2, "historia": 1 }
   },
@@ -203,7 +203,7 @@
     "titulo": "Evil West",
     "saga": "evil-west",
     "generos": ["accion"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1065310/header.jpg",
     "descripcion": "Caza vampiros en un salvaje oeste sobrenatural a puñetazos, disparos y descargas eléctricas.",
     "etiquetas": { "accion": 3, "atmosfera": 2, "dificultad": 1 }
   },
@@ -212,7 +212,7 @@
     "titulo": "ULTRAKILL",
     "saga": "ultrakill",
     "generos": ["accion"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229490/header.jpg",
     "descripcion": "Un shooter retro a velocidad infernal donde la sangre es tu única fuente de vida.",
     "etiquetas": { "accion": 3, "dificultad": 3 }
   },
@@ -221,7 +221,7 @@
     "titulo": "Sifu",
     "saga": "sifu",
     "generos": ["accion"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138710/header.jpg",
     "descripcion": "Kung fu exigente en busca de venganza, donde cada derrota te hace envejecer.",
     "etiquetas": { "dificultad": 3, "accion": 2, "historia": 1 }
   },
@@ -230,7 +230,7 @@
     "titulo": "Ninja Gaiden 2",
     "saga": "ninja-gaiden",
     "generos": ["accion"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3287520/header.jpg",
     "descripcion": "Hack and slash clásico, rápido y despiadado, para quienes buscan un verdadero reto.",
     "etiquetas": { "accion": 3, "dificultad": 3 }
   },
@@ -248,7 +248,7 @@
     "titulo": "Outer Wilds",
     "saga": "outer-wilds",
     "generos": ["aventura"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/079ae4a7ff4b5875adc5c63c4c0b84e5a3e6966b/header.jpg",
     "descripcion": "Un sistema solar en bucle de 22 minutos y un misterio que solo resuelve tu curiosidad.",
     "etiquetas": { "exploracion": 3, "puzles": 3, "historia": 2, "atmosfera": 2 }
   },
@@ -266,7 +266,7 @@
     "titulo": "Red Dead Redemption 2",
     "saga": "red-dead",
     "generos": ["aventura"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
     "descripcion": "La caída de una banda de forajidos en un salvaje oeste vivo y lleno de detalles.",
     "etiquetas": { "historia": 3, "exploracion": 3, "atmosfera": 3, "accion": 2 }
   },
@@ -275,7 +275,7 @@
     "titulo": "The Last of Us Part I",
     "saga": "the-last-of-us",
     "generos": ["aventura"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/header.jpg",
     "descripcion": "Joel y Ellie cruzan un país devastado en una historia de supervivencia y vínculo.",
     "etiquetas": { "historia": 3, "supervivencia": 2, "sigilo": 2, "tension": 2, "accion": 1 }
   },
@@ -284,7 +284,7 @@
     "titulo": "Uncharted 4: El desenlace del ladrón",
     "saga": "uncharted",
     "generos": ["aventura"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/header_spanish.jpg",
     "descripcion": "Una última búsqueda del tesoro llena de escaladas, tiroteos y escenas de película.",
     "etiquetas": { "accion": 2, "historia": 2, "exploracion": 2, "puzles": 1 }
   },
@@ -293,7 +293,7 @@
     "titulo": "Hollow Knight",
     "saga": "hollow-knight",
     "generos": ["aventura"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg",
     "descripcion": "Un reino de insectos en ruinas, interconectado y lleno de rincones por descubrir.",
     "etiquetas": { "exploracion": 3, "dificultad": 3, "atmosfera": 3, "accion": 2 }
   },
@@ -302,7 +302,7 @@
     "titulo": "Journey",
     "saga": "journey",
     "generos": ["aventura"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/header.jpg",
     "descripcion": "Un viaje breve y silencioso por el desierto que se cuenta sin palabras.",
     "etiquetas": { "atmosfera": 3, "exploracion": 2, "historia": 1 }
   },
@@ -311,7 +311,7 @@
     "titulo": "Firewatch",
     "saga": "firewatch",
     "generos": ["aventura"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383870/41a7d0ff4c2dab4ed69c53c9a29c931e6f62948d/header.jpg",
     "descripcion": "Un verano como vigía forestal, una voz en la radio y un misterio en el bosque.",
     "etiquetas": { "historia": 3, "atmosfera": 3, "exploracion": 2, "psicologico": 1 }
   },
@@ -320,7 +320,7 @@
     "titulo": "Life is Strange",
     "saga": "life-is-strange",
     "generos": ["aventura"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/319630/header.jpg",
     "descripcion": "Una estudiante descubre que puede rebobinar el tiempo y cada decisión cambia su historia.",
     "etiquetas": { "historia": 3, "puzles": 1, "atmosfera": 2, "psicologico": 1 }
   },
@@ -330,7 +330,7 @@
     "titulo": "Stardew Valley",
     "saga": "stardew-valley",
     "generos": ["simulacion"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
     "descripcion": "Hereda una granja, cultiva, haz amigos en el pueblo y vive a tu propio ritmo.",
     "etiquetas": { "exploracion": 2, "historia": 2, "atmosfera": 2, "puzles": 1 }
   },
@@ -339,7 +339,7 @@
     "titulo": "Los Sims 4",
     "saga": "the-sims",
     "generos": ["simulacion"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/header.jpg",
     "descripcion": "Crea personas, construye su casa y decide cada detalle de sus vidas.",
     "etiquetas": { "historia": 2, "exploracion": 1, "puzles": 1 }
   },
@@ -348,7 +348,7 @@
     "titulo": "Microsoft Flight Simulator",
     "saga": "flight-simulator",
     "generos": ["simulacion"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1250410/header.jpg",
     "descripcion": "Pilota aviones reales sobre una recreación de todo el planeta.",
     "etiquetas": { "exploracion": 3, "atmosfera": 2, "dificultad": 2 }
   },
@@ -357,7 +357,7 @@
     "titulo": "Euro Truck Simulator 2",
     "saga": "truck-simulator",
     "generos": ["simulacion"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg",
     "descripcion": "Recorre las carreteras de Europa al volante de un camión y haz crecer tu empresa.",
     "etiquetas": { "exploracion": 2, "atmosfera": 2, "puzles": 1 }
   },
@@ -366,7 +366,7 @@
     "titulo": "Cities: Skylines",
     "saga": "cities-skylines",
     "generos": ["simulacion"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/255710/header.jpg",
     "descripcion": "Diseña y gestiona tu propia ciudad, desde el tráfico hasta los servicios públicos.",
     "etiquetas": { "puzles": 3, "dificultad": 1 }
   },
@@ -375,7 +375,7 @@
     "titulo": "Planet Zoo",
     "saga": "planet-zoo",
     "generos": ["simulacion"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/703080/header.jpg",
     "descripcion": "Construye el zoológico de tus sueños y cuida del bienestar de cada animal.",
     "etiquetas": { "puzles": 2, "exploracion": 1, "atmosfera": 1 }
   },
@@ -384,7 +384,7 @@
     "titulo": "PowerWash Simulator",
     "saga": "powerwash-simulator",
     "generos": ["simulacion"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1290000/header.jpg",
     "descripcion": "Limpia a presión casas, vehículos y parques en una experiencia tranquila y satisfactoria.",
     "etiquetas": { "puzles": 1, "atmosfera": 1 }
   },
@@ -393,7 +393,7 @@
     "titulo": "Kerbal Space Program",
     "saga": "kerbal",
     "generos": ["simulacion"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/header.jpg",
     "descripcion": "Diseña cohetes y aprende física real intentando llegar a otros planetas.",
     "etiquetas": { "puzles": 3, "dificultad": 3, "exploracion": 2 }
   },
@@ -402,7 +402,7 @@
     "titulo": "Frostpunk",
     "saga": "frostpunk",
     "generos": ["simulacion"],
-    "imagen": null,
+    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/abcd2bf3c275092d637d7dd98e0061dbdd2fd2da/header.jpg",
     "descripcion": "Gestiona la última ciudad de un mundo helado tomando decisiones morales difíciles.",
     "etiquetas": { "supervivencia": 3, "dificultad": 2, "historia": 2, "atmosfera": 2, "puzles": 2 }
   },

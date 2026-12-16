@@ -136,7 +136,7 @@ function mostrarPantalla(pantalla, contenedor) {
           >
             <img
               class="imagen-referente"
-              src="estilo/assets/devil-may-cry.jpg"
+              src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/601150/header.jpg"
               alt="Portada de Devil May Cry"
             />
 
@@ -152,7 +152,7 @@ function mostrarPantalla(pantalla, contenedor) {
           >
             <img
               class="imagen-referente"
-              src="estilo/assets/god-of-war.jpg"
+              src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg"
               alt="Portada de God of War"
             />
 

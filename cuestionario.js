@@ -83,7 +83,9 @@ async function cargarConReintentos(url, maxIntentos = 3) {
     try {
       const respuesta = await fetch(url);
       if (respuesta.ok) return respuesta.json();
-      console.warn(`Intento ${intento + 1}: error ${respuesta.status} en ${url}`);
+      console.warn(
+        `Intento ${intento + 1}: error ${respuesta.status} en ${url}`,
+      );
     } catch (error) {
       console.warn(`Intento ${intento + 1} fallido en ${url}`, error);
     }
@@ -109,7 +111,8 @@ function obtenerSeccion(datos, estadoTest) {
     case "personalidad":
       return {
         preguntas: datos.personalidad.preguntas,
-        puntosIniciales: datos.personalidad.puntosIniciales[estadoTest.rasgo] ?? {},
+        puntosIniciales:
+          datos.personalidad.puntosIniciales[estadoTest.rasgo] ?? {},
       };
 
     default:
@@ -175,7 +178,8 @@ function calcularPerfil() {
   const perfil = { ...cuestionario.puntosIniciales };
 
   cuestionario.respuestas.forEach((indiceOpcion, indicePregunta) => {
-    const opcion = cuestionario.preguntas[indicePregunta].opciones[indiceOpcion];
+    const opcion =
+      cuestionario.preguntas[indicePregunta].opciones[indiceOpcion];
     sumarPuntos(perfil, opcion.puntos);
   });
 
@@ -197,7 +201,7 @@ function filtrarJuegos(juegos, estadoTest) {
   return juegos.filter(
     (juego) =>
       juego.generos.includes(estadoTest.genero) &&
-      juego.saga !== estadoTest.referente
+      juego.saga !== estadoTest.referente,
   );
 }
 
@@ -233,7 +237,10 @@ function elegirRecomendados(juegosOrdenados, cantidad) {
 }
 
 function recomendarJuegos(perfil) {
-  const candidatos = filtrarJuegos(cuestionario.juegos, cuestionario.estadoTest);
+  const candidatos = filtrarJuegos(
+    cuestionario.juegos,
+    cuestionario.estadoTest,
+  );
 
   const ordenados = candidatos
     .map((juego) => ({ ...juego, puntaje: puntuarJuego(perfil, juego) }))
